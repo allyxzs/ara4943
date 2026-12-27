@@ -1,0 +1,10 @@
+name: ara4943
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Glass & Crystal Guide — Interactive glass & crystal guide with educational guidance, myths and truths and FAQs (ARA 4943, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4943:
+    main: src/main.cr
